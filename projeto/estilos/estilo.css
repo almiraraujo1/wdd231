@@ -1,0 +1,97 @@
+/* Planejamento do site - Fire Fight (wdd231) */
+
+/* Fontes: Source Sans 3 no texto e Barlow Condensed nos títulos */
+body {
+  font-family: "Source Sans 3", Arial, sans-serif;
+  color: #14213d;            /* azul escuro: texto */
+  background-color: #f5f5f2; /* branco giz: fundo */
+  line-height: 1.5;
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: "Barlow Condensed", Arial, sans-serif;
+}
+
+h2 {
+  color: #c1272d; /* vermelho: títulos de seção */
+}
+
+a {
+  color: #c1272d;
+}
+
+img {
+  max-width: 100%; /* a imagem nunca passa da largura da tela */
+  height: auto;
+}
+
+/* Cabeçalho e rodapé */
+header, footer {
+  background-color: #14213d;
+  color: #f5f5f2;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Logotipo: texto em um quadrado vermelho */
+.logo {
+  display: inline-block;
+  background-color: #c1272d;
+  color: #f5f5f2;
+  font-family: "Barlow Condensed", Arial, sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-bottom: 5px solid #e0b04a;
+}
+
+/* Quadradinhos de cor */
+.cor {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #5b6475;
+  vertical-align: middle;
+}
+.azul { background-color: #14213d; }
+.vermelho { background-color: #c1272d; }
+.branco { background-color: #f5f5f2; }
+.areia { background-color: #e0b04a; }
+.cinza { background-color: #5b6475; }
+
+/* Exemplos de fonte */
+.fonte-titulo {
+  font-family: "Barlow Condensed", Arial, sans-serif;
+  font-size: 1.8rem;
+  color: #c1272d;
+}
+
+/* Tabela dos cenários */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+th, td {
+  border: 1px solid #5b6475;
+  padding: 8px;
+  text-align: left;
+}
+th {
+  background-color: #14213d;
+  color: #f5f5f2;
+}
+
+/* Imagens dos wireframes */
+figure {
+  margin: 0 0 20px 0;
+}
+figcaption {
+  color: #5b6475;
+}
