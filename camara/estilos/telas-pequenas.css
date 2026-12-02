@@ -465,7 +465,8 @@ footer p {
 /* Botões: enviar, fechar a janela e voltar */
 .botao-enviar,
 .botao-fechar,
-.botao-voltar {
+.botao-voltar,
+.botao-saiba-mais {
   display: inline-block;
   background-color: var(--cor-primaria);
   color: #ffffff;
@@ -485,7 +486,8 @@ footer p {
 
 .botao-enviar:hover,
 .botao-fechar:hover,
-.botao-voltar:hover {
+.botao-voltar:hover 
+.botao-saiba-mais:hover {
   background-color: #083a4f;
 }
 
@@ -628,3 +630,142 @@ footer p {
 }
 
 /* Final CSS Página de Associação */
+
+/* Início CSS Página Sobre */
+
+/* ----- Mensagem de Visita ----- */
+.mensagem-visita {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background-color: #e8f3f6;
+  border-left: 6px solid var(--cor-primaria);
+  border-radius: 4px;
+  padding: 0.5rem 0.5rem 0.5rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.mensagem-visita[hidden] {
+  display: none;
+}
+
+.botao-fechar-mensagem {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  background: transparent;
+  border: none;
+  color: var(--cor-texto);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* ----- Introdução e Dados da Cidade ----- */
+.sobre-intro {
+  margin-bottom: 1.5rem;
+}
+
+.sobre-intro p {
+  margin-bottom: 1rem;
+}
+
+.fatos-lista {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.fatos-lista li {
+  background-color: #ffffff;
+  border-top: 4px solid var(--cor-secundaria);
+  border-radius: 8px;
+  padding: 0.75rem;
+  box-shadow: 0 1px 4px #00000026;
+}
+
+.fatos-lista strong {
+  display: block;
+  font-size: 1.3rem;
+  color: var(--cor-primaria);
+}
+
+.fatos-lista span {
+  font-size: 0.85rem;
+}
+
+/* ----- Cartões dos lugares: áreas de grade nomeadas ----- */
+/* Telas pequenas: 1 coluna, um cartão embaixo do outro */
+.sobre-galeria {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "c1"
+    "c2"
+    "c3"
+    "c4"
+    "c5"
+    "c6"
+    "c7"
+    "c8";
+}
+
+.sobre-cartao:nth-child(1) { grid-area: c1; }
+.sobre-cartao:nth-child(2) { grid-area: c2; }
+.sobre-cartao:nth-child(3) { grid-area: c3; }
+.sobre-cartao:nth-child(4) { grid-area: c4; }
+.sobre-cartao:nth-child(5) { grid-area: c5; }
+.sobre-cartao:nth-child(6) { grid-area: c6; }
+.sobre-cartao:nth-child(7) { grid-area: c7; }
+.sobre-cartao:nth-child(8) { grid-area: c8; }
+
+.sobre-cartao {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 1px 4px #00000026;
+}
+
+.sobre-cartao h2 {
+  font-size: 1.1rem;
+  color: var(--cor-primaria);
+}
+
+.sobre-cartao figure {
+  width: 100%;
+  max-width: 300px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.sobre-cartao img {
+  width: 100%;
+  height: auto;
+}
+
+.sobre-cartao address {
+  font-style: normal;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.sobre-cartao p {
+  font-size: 0.9rem;
+}
+
+.sobre-cartao .botao-saiba-mais {
+  margin-top: auto;
+}
+
+/* Texto da janela (modal) */
+.modal p {
+  margin-bottom: 1rem;
+}
+
+/* Final CSS Página Sobre */

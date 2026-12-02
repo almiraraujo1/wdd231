@@ -116,4 +116,45 @@
     width: auto;
   }
   /* Final CSS Página de Associação */
+
+  /* Início CSS Página Sobre */
+
+@media (min-width: 641px) {
+  .sobre-galeria {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "c1 c1"
+      "c2 c3"
+      "c4 c5"
+      "c6 c6"
+      "c7 c8";
+  }
+
+  .fatos-lista {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Efeito ao passar o mouse na imagem (só aparece em telas maiores, não no celular) */
+  .sobre-cartao img {
+    transition: transform 0.4s ease, filter 0.4s ease;
+  }
+
+  .sobre-cartao img:hover {
+    transform: scale(1.08);
+    filter: brightness(1.1) saturate(1.2);
+  }
+}
+
+/* Telas grandes (1025px em diante): 4 colunas, o primeiro cartão fica grande */
+@media (min-width: 1025px) {
+  .sobre-galeria {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "c1 c1 c2 c3"
+      "c1 c1 c4 c5"
+      "c6 c7 c7 c8";
+  }
+}
+
+/* Final CSS Página Sobre */
 }
