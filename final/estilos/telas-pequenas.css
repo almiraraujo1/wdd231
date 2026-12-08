@@ -1,0 +1,328 @@
+/* ==========================================================
+   Fire Fight - estilos para TELAS PEQUENAS (celular)
+   Este é o arquivo base: vale para todas as telas.
+   O arquivo telas-grandes.css só muda o que for preciso
+   a partir de 48em (mais ou menos 768px).
+   ========================================================== */
+
+:root {
+  --tinta: #161616;
+  --fundo: #f4f4f4;
+  --branco: #ffffff;
+  --acento: #b3201a;
+  --acento-escuro: #8f1914;
+  --borda: #5c5c5c;
+}
+
+/* box-sizing: o padding e a borda entram na largura, assim nada estoura a tela */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--tinta);
+  background-color: var(--fundo);
+}
+
+/* Imagens nunca passam da largura da tela e mantêm a proporção */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--acento-escuro);
+}
+
+/* Contorno visível quando o usuário navega pelo teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--acento);
+  outline-offset: 3px;
+}
+
+/* ---------- Cabeçalho e menu ---------- */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  /* O padding dos lados alinha o logo e o menu com o conteúdo do main (alinhamento).
+     max() escolhe o maior valor: 1rem no celular ou a margem de centralização em telas largas */
+  padding: 0.75rem max(1rem, calc((100% - 70rem) / 2 + 1rem));
+  color: var(--branco);
+  background-color: var(--tinta);
+}
+
+/* No fundo escuro o contorno de foco precisa ser claro */
+header a:focus-visible,
+header button:focus-visible {
+  outline-color: var(--branco);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--branco);
+  text-decoration: none;
+}
+
+/* Botão hambúrguer (só aparece em telas pequenas) */
+.menu-botao {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.5rem;
+  color: var(--branco);
+  background: none;
+  border: 2px solid var(--branco);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+nav {
+  flex-basis: 100%;
+}
+
+/* Em telas pequenas o menu começa escondido... */
+.menu {
+  display: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ...e a classe "aberto" (colocada pelo JavaScript) mostra os links um embaixo do outro */
+.menu.aberto {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu a {
+  display: block;
+  padding: 0.75rem 1rem;
+  font-weight: bold;
+  color: var(--branco);
+  text-decoration: none;
+  border-top: 1px solid #444444;
+}
+
+.menu a:hover {
+  background-color: #333333;
+}
+
+/* Wayfinding: destaca o link da página onde o usuário está */
+.menu a[aria-current="page"] {
+  background-color: var(--acento);
+}
+
+/* ---------- Conteúdo principal ---------- */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+h2 {
+  margin-top: 2rem;
+  font-size: 1.5rem;
+}
+
+h3 {
+  margin-top: 0;
+}
+
+.cartao h2 {
+  margin-top: 0;
+}
+
+/* Pulo do Gato: no celular fica em coluna (texto e imagem um embaixo do outro) */
+.destaque {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.destaque > * {
+  flex: 1;
+}
+
+figure {
+  margin: 0;
+}
+
+/* Botão (serve para <button> e para <a class="botao">) */
+.botao {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  font: inherit;
+  font-weight: bold;
+  color: var(--branco);
+  text-decoration: none;
+  background-color: var(--acento);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background-color: var(--acento-escuro);
+}
+
+/* ---------- Cartões em Grid ---------- */
+/* Pulo do Gato: auto-fit + minmax: o navegador decide quantas colunas cabem na tela */
+.cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cartao {
+  padding: 1rem;
+  background-color: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+}
+
+.cartao p {
+  margin: 0.5rem 0;
+}
+
+.nivel {
+  font-weight: bold;
+  color: var(--acento);
+}
+
+blockquote {
+  margin: 0;
+}
+
+.autor {
+  font-weight: bold;
+}
+
+/* ---------- Filtros da página de turmas ---------- */
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.filtro {
+  padding: 0.5rem 1rem;
+  font: inherit;
+  font-weight: bold;
+  color: var(--tinta);
+  background-color: var(--branco);
+  border: 2px solid var(--tinta);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* O botão do filtro ativo fica escuro (o JavaScript troca o aria-pressed) */
+.filtro[aria-pressed="true"] {
+  color: var(--branco);
+  background-color: var(--tinta);
+}
+
+/* ---------- Janela modal ---------- */
+dialog {
+  width: min(90%, 28rem);
+  padding: 1.5rem;
+  border: 2px solid var(--tinta);
+  border-radius: 8px;
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+dialog h2 {
+  margin-top: 0;
+}
+
+/* ---------- Formulário ---------- */
+.contato {
+  display: grid;
+  gap: 2rem;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  font: inherit;
+  color: var(--tinta);
+  background-color: var(--branco);
+  border: 2px solid var(--borda);
+  border-radius: 4px;
+}
+
+/* Pulo do Gato: Aviso da busca de CEP, bem junto do campo do CEP (proximidade) */
+#cep-aviso {
+  margin: 0.25rem 0 0;
+}
+
+form .botao {
+  margin-top: 1.5rem;
+}
+
+form label:first-child {
+  margin-top: 0;
+}
+
+/* Página enviado.html */
+dt {
+  margin-top: 0.75rem;
+  font-weight: bold;
+}
+
+dd {
+  margin-left: 0;
+}
+
+/* ---------- Rodapé ---------- */
+footer {
+  padding: 1rem;
+  margin-top: 2rem;
+  text-align: center;
+  color: var(--branco);
+  background-color: var(--tinta);
+}
+
+footer p {
+  margin: 0.25rem 0;
+}

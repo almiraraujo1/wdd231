@@ -1,0 +1,51 @@
+/* ==========================================================
+   Fire Fight - estilos para TELAS GRANDES (tablet e computador)
+   Este arquivo é carregado depois do telas-pequenas.css, então
+   as regras daqui trocam as de lá quando a tela tem 48em ou mais.
+   ========================================================== */
+
+/* Tela com largura de 48em ou mais (mais ou menos 768px) */
+@media (min-width: 48em) {
+  /* Esconde o hambúrguer e mostra os links lado a lado com Flexbox */
+  .menu-botao {
+    display: none;
+  }
+
+  nav {
+    flex-basis: auto;
+  }
+
+  .menu,
+  .menu.aberto {
+    display: flex;
+    flex-direction: row;
+    gap: 0.25rem;
+  }
+
+  .menu a {
+    border-top: none;
+    border-radius: 4px;
+  }
+
+  h1 {
+    font-size: 2.75rem;
+  }
+
+  /* Texto e imagem passam a ficar lado a lado */
+  .destaque {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  /* Formulário à esquerda e informações à direita */
+  .contato {
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+  }
+
+  /* sticky: o cartão "Onde estamos" acompanha a rolagem e fica visível enquanto a pessoa preenche */
+  .contato aside {
+    position: sticky;
+    top: 1rem;
+  }
+}

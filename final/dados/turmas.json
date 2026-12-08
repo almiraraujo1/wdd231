@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "nome": "Fundamentos - manhã",
+    "nivel": "Iniciante",
+    "dias": "Segunda, quarta e sexta",
+    "horario": "06:00 às 07:00",
+    "instrutor": "Prof. Carlos Lima",
+    "vagas": 12,
+    "descricao": "Postura, guarda e golpes básicos de soco, chute e joelhada em um ritmo tranquilo."
+  },
+  {
+    "id": 2,
+    "nome": "Fundamentos - meio-dia",
+    "nivel": "Iniciante",
+    "dias": "Terça e quinta",
+    "horario": "12:00 às 13:00",
+    "instrutor": "Profa. Juliana Costa",
+    "vagas": 10,
+    "descricao": "Aula curta para quem tem pouco tempo no horário do almoço."
+  },
+  {
+    "id": 3,
+    "nome": "Fundamentos - noite",
+    "nivel": "Iniciante",
+    "dias": "Segunda, quarta e sexta",
+    "horario": "19:00 às 20:00",
+    "instrutor": "Prof. Carlos Lima",
+    "vagas": 15,
+    "descricao": "Primeiros passos no muay thai depois do trabalho, com aquecimento e alongamento."
+  },
+  {
+    "id": 4,
+    "nome": "Fundamentos - sábado",
+    "nivel": "Iniciante",
+    "dias": "Sábado",
+    "horario": "08:00 às 09:30",
+    "instrutor": "Prof. Rafael Souza",
+    "vagas": 14,
+    "descricao": "Aula mais longa para praticar com calma os golpes aprendidos na semana."
+  },
+  {
+    "id": 5,
+    "nome": "Condicionamento para iniciantes",
+    "nivel": "Iniciante",
+    "dias": "Terça e quinta",
+    "horario": "20:00 às 21:00",
+    "instrutor": "Profa. Juliana Costa",
+    "vagas": 12,
+    "descricao": "Circuito de exercícios para ganhar fôlego e força antes de lutar."
+  },
+  {
+    "id": 6,
+    "nome": "Técnica e combinações - manhã",
+    "nivel": "Intermediário",
+    "dias": "Terça e quinta",
+    "horario": "06:00 às 07:00",
+    "instrutor": "Prof. Rafael Souza",
+    "vagas": 10,
+    "descricao": "Combinações de socos, chutes e cotovelos treinadas em duplas."
+  },
+  {
+    "id": 7,
+    "nome": "Técnica e combinações - noite",
+    "nivel": "Intermediário",
+    "dias": "Segunda e quarta",
+    "horario": "20:00 às 21:00",
+    "instrutor": "Prof. Carlos Lima",
+    "vagas": 12,
+    "descricao": "Evolução das combinações com foco em velocidade e precisão."
+  },
+  {
+    "id": 8,
+    "nome": "Clinch e joelhadas",
+    "nivel": "Intermediário",
+    "dias": "Sexta",
+    "horario": "19:00 às 20:30",
+    "instrutor": "Prof. Rafael Souza",
+    "vagas": 8,
+    "descricao": "Treino de agarre, equilíbrio e joelhadas na curta distância."
+  },
+  {
+    "id": 9,
+    "nome": "Defesa e contra-ataque",
+    "nivel": "Intermediário",
+    "dias": "Terça e quinta",
+    "horario": "19:00 às 20:00",
+    "instrutor": "Profa. Juliana Costa",
+    "vagas": 10,
+    "descricao": "Aprenda a bloquear, esquivar e responder com um contra-ataque."
+  },
+  {
+    "id": 10,
+    "nome": "Treino de manoplas",
+    "nivel": "Intermediário",
+    "dias": "Sábado",
+    "horario": "10:00 às 11:30",
+    "instrutor": "Prof. Carlos Lima",
+    "vagas": 10,
+    "descricao": "Golpes nas manoplas com o professor para melhorar a potência."
+  },
+  {
+    "id": 11,
+    "nome": "Sparring controlado",
+    "nivel": "Avançado",
+    "dias": "Segunda e quarta",
+    "horario": "21:00 às 22:00",
+    "instrutor": "Prof. Rafael Souza",
+    "vagas": 8,
+    "descricao": "Lutas com contato leve para praticar a técnica em situação real."
+  },
+  {
+    "id": 12,
+    "nome": "Sparring livre",
+    "nivel": "Avançado",
+    "dias": "Sexta",
+    "horario": "20:30 às 22:00",
+    "instrutor": "Prof. Carlos Lima",
+    "vagas": 6,
+    "descricao": "Lutas com mais intensidade, sempre com supervisão do professor."
+  },
+  {
+    "id": 13,
+    "nome": "Preparação para competição",
+    "nivel": "Avançado",
+    "dias": "Terça e quinta",
+    "horario": "06:00 às 07:30",
+    "instrutor": "Prof. Rafael Souza",
+    "vagas": 6,
+    "descricao": "Plano de treino para quem vai competir, com estratégia e condicionamento."
+  },
+  {
+    "id": 14,
+    "nome": "Técnica avançada",
+    "nivel": "Avançado",
+    "dias": "Sábado",
+    "horario": "11:30 às 13:00",
+    "instrutor": "Profa. Juliana Costa",
+    "vagas": 8,
+    "descricao": "Refinamento dos golpes e das combinações mais difíceis."
+  },
+  {
+    "id": 15,
+    "nome": "Condicionamento avançado",
+    "nivel": "Avançado",
+    "dias": "Quarta e sexta",
+    "horario": "12:00 às 13:00",
+    "instrutor": "Prof. Carlos Lima",
+    "vagas": 10,
+    "descricao": "Treino pesado de força e resistência para quem já tem experiência."
+  }
+]

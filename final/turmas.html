@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fire Fight | Turmas e horários</title>
+  <meta name="description" content="Veja as turmas de muay thai da Fire Fight, com dias, horários e instrutores. Filtre por nível.">
+  <meta name="author" content="Almir Araujo">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Fire Fight | Turmas e horários">
+  <meta property="og:description" content="Veja as turmas de muay thai da Fire Fight, com dias, horários e instrutores. Filtre por nível.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://almiraraujo1.github.io/wdd231/final/turmas.html">
+  <meta property="og:image" content="https://almiraraujo1.github.io/wdd231/projeto/imagens/og-firefight.jpg">
+
+  <!-- Favicon, CSS e Scripts -->
+  <link rel="icon" href="imagens/logo.svg" type="image/svg">
+  <link rel="stylesheet" href="estilos/telas-pequenas.css">
+  <link rel="stylesheet" href="estilos/telas-grandes.css">
+
+  <!-- type="module" é o que permite usar import/export no JavaScript (módulos ES) -->
+  <script type="module" src="scripts/geral.js"></script>
+  <script type="module" src="scripts/turmas.js"></script>
+</head>
+<body>
+  <!-- Cabeçalho: logo, botão do menu hambúrguer e navegação -->
+  <header>
+    <a class="logo" href="index.html">
+      <img src="imagens/logo.svg" alt="" width="48" height="48" loading="lazy">
+      <span>Fire Fight</span>
+    </a>
+
+    <!-- Este botão só aparece em telas pequenas. O JavaScript (menu.js) abre e fecha o menu -->
+    <button id="menu-botao" class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">☰</button>
+
+    <nav aria-label="Menu principal">
+      <!-- Wayfinding: o link da página atual tem aria-current="page" e fica destacado no CSS -->
+      <ul id="menu-principal" class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="luta.html">A luta e depoimentos</a></li>
+          <li><a href="turmas.html" aria-current="page">Turmas</a></li>
+          <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Turmas e horários</h1>
+    <p>Escolha um nível para filtrar as turmas. O filtro escolhido fica salvo neste navegador.</p>
+
+    <!-- Botões de filtro. O data-nivel guarda o nível que o JavaScript vai usar -->
+    <div class="filtros" role="group" aria-label="Filtrar turmas por nível">
+      <button type="button" class="filtro" data-nivel="Todas" aria-pressed="true">Todas</button>
+      <button type="button" class="filtro" data-nivel="Iniciante" aria-pressed="false">Iniciante</button>
+      <button type="button" class="filtro" data-nivel="Intermediário" aria-pressed="false">Intermediário</button>
+      <button type="button" class="filtro" data-nivel="Avançado" aria-pressed="false">Avançado</button>
+    </div>
+
+    <!-- aria-live avisa leitores de tela quando esse texto muda -->
+    <p id="contador" aria-live="polite"></p>
+    <p id="mensagem"></p>
+
+    <!-- Os cartões das turmas são criados pelo JavaScript (turmas.js) a partir do arquivo data/turmas.json -->
+    <ul id="lista-turmas" class="cartoes"></ul>
+
+    <!-- Janela modal (dialog). O JavaScript abre com showModal() e fecha com close() -->
+    <dialog id="modal-turma" aria-labelledby="modal-titulo">
+      <div id="modal-conteudo"></div>
+      <button type="button" id="modal-fechar" class="botao">Fechar</button>
+    </dialog>
+  </main>
+
+  <!-- Rodapé: o ano e a data da última modificação são preenchidos pelo JavaScript (rodape.js) -->
+  <footer>
+    <p>© <span id="ano"></span> • Almir Araujo • Fire Fight</p>
+    <p id="ultima-modificacao"></p>
+  </footer>
+</body>
+</html>

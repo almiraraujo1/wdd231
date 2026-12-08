@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fire Fight | A luta e depoimentos</title>
+  <meta name="description" content="Entenda o que é o muay thai, seus benefícios e veja o que os alunos da Fire Fight dizem sobre os treinos.">
+  <meta name="author" content="Almir Araujo">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Fire Fight | A luta e depoimentos">
+  <meta property="og:description" content="Entenda o que é o muay thai, seus benefícios e veja o que os alunos da Fire Fight dizem sobre os treinos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://almiraraujo1.github.io/wdd231/final/luta.html">
+  <meta property="og:image" content="https://almiraraujo1.github.io/wdd231/projeto/imagens/og-firefight.jpg">
+
+  <!-- Favicon, CSS e Script -->
+  <link rel="icon" href="imagens/logo.svg" type="image/svg">
+  <link rel="stylesheet" href="estilos/telas-pequenas.css">
+  <link rel="stylesheet" href="estilos/telas-grandes.css">
+
+  <!-- type="module" é o que permite usar import/export no JavaScript (módulos ES) -->
+  <script type="module" src="scripts/geral.js"></script>
+</head>
+<body>
+  <!-- Cabeçalho: logo, botão do menu hambúrguer e navegação -->
+  <header>
+    <a class="logo" href="index.html">
+      <img src="imagens/logo.svg" alt="" width="48" height="48" loading="lazy">
+      <span>Fire Fight</span>
+    </a>
+
+    <!-- Este botão só aparece em telas pequenas. O JavaScript (menu.js) abre e fecha o menu -->
+    <button id="menu-botao" class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">☰</button>
+
+    <nav aria-label="Menu principal">
+      <!-- Wayfinding: o link da página atual tem aria-current="page" e fica destacado no CSS -->
+      <ul id="menu-principal" class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="luta.html" aria-current="page">A luta e depoimentos</a></li>
+          <li><a href="turmas.html">Turmas</a></li>
+          <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>A luta e depoimentos</h1>
+
+    <!-- Seção sobre a luta: imagem e texto lado a lado nas telas grandes (Flexbox) -->
+    <section class="destaque">
+      <figure>
+        <img src="imagens/chutes.webp" alt="Dois lutadores treinando chutes com as manoplas" width="800" height="500" loading="lazy">
+      </figure>
+      <div>
+        <h2>O que é o muay thai</h2>
+        <p>O muay thai é a arte marcial da Tailândia, conhecida como a "arte das oito armas": punhos, cotovelos, joelhos e canelas. Ele trabalha o corpo todo e também a disciplina.</p>
+        <ul>
+          <li>Melhora o condicionamento físico</li>
+          <li>Aumenta a força e a flexibilidade</li>
+          <li>Ensina defesa pessoal</li>
+          <li>Ajuda a aliviar o estresse</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>O que dizem os alunos</h2>
+      <div class="cartoes">
+        <article class="cartao">
+          <blockquote>
+            <p>Comecei sem nenhuma experiência e hoje treino com confiança. Os professores explicam cada golpe com calma.</p>
+          </blockquote>
+          <p class="autor">Ana Souza, aluna há 1 ano</p>
+        </article>
+        <article class="cartao">
+          <blockquote>
+            <p>Perdi peso, ganhei disposição e fiz amigos. A turma da noite é muito animada.</p>
+          </blockquote>
+          <p class="autor">Bruno Lima, aluno há 8 meses</p>
+        </article>
+        <article class="cartao">
+          <blockquote>
+            <p>A preparação para competição me ajudou a evoluir muito na técnica e no condicionamento.</p>
+          </blockquote>
+          <p class="autor">Carla Mendes, aluna há 3 anos</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé: o ano e a data da última modificação são preenchidos pelo JavaScript (rodape.js) -->
+  <footer>
+    <p>© <span id="ano"></span> • Almir Araujo • Fire Fight</p>
+    <p id="ultima-modificacao"></p>
+  </footer>
+</body>
+</html>

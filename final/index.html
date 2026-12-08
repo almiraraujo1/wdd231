@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fire Fight | Academia de muay thai</title>
+  <meta name="description" content="Conheça a Fire Fight, academia de muay thai com turmas para iniciantes, intermediários e avançados.">
+  <meta name="author" content="Almir Araujo">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Fire Fight | Academia de muay thai">
+  <meta property="og:description" content="Conheça a Fire Fight, academia de muay thai com turmas para iniciantes, intermediários e avançados.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://almiraraujo1.github.io/wdd231/final/index.html">
+  <meta property="og:image" content="https://almiraraujo1.github.io/wdd231/projeto/imagens/og-firefight.jpg">
+
+  <!-- Favicon, CSS e Scripts -->
+  <link rel="icon" href="imagens/logo.svg" type="image/svg">
+  <link rel="stylesheet" href="estilos/telas-pequenas.css">
+  <link rel="stylesheet" href="estilos/telas-grandes.css">
+
+  <!-- type="module" é o que permite usar import/export no JavaScript (módulos ES) -->
+  <script type="module" src="scripts/geral.js"></script>
+</head>
+<body>
+  <!-- Cabeçalho: logo, botão do menu hambúrguer e navegação -->
+  <header>
+    <a class="logo" href="index.html">
+      <img src="imagens/logo.svg" alt="" width="48" height="48" loading="lazy">
+      <span>Fire Fight</span>
+    </a>
+
+    <!-- Este botão só aparece em telas pequenas. O JavaScript (menu.js) abre e fecha o menu -->
+    <button id="menu-botao" class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">☰</button>
+
+    <nav aria-label="Menu principal">
+      <!-- Wayfinding: o link da página atual tem aria-current="page" e fica destacado no CSS -->
+      <ul id="menu-principal" class="menu">
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="luta.html">A luta e depoimentos</a></li>
+          <li><a href="turmas.html">Turmas</a></li>
+          <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Destaque da página inicial: texto à esquerda e foto à direita nas telas grandes -->
+    <section class="destaque">
+      <div>
+        <h1>Muay thai para quem está começando e para quem quer evoluir</h1>
+        <p>A Fire Fight é uma academia de muay thai com turmas para todos os níveis. Venha fazer uma aula e conhecer a nossa equipe.</p>
+        <a class="botao" href="turmas.html">Conheça as turmas</a>
+      </div>
+      <!-- width e height mantêm a proporção da imagem e evitam que a página "pule" ao carregar.
+           loading="lazy" faz a imagem só carregar quando chega perto da tela (carregamento lento) -->
+      <figure>
+        <img src="imagens/alunos.webp" alt="Alunos treinando muay thai no ringue da academia Fire Fight" width="800" height="500" loading="lazy">
+      </figure>
+    </section>
+
+    <section>
+      <h2>Nossas turmas</h2>
+      <ul class="cartoes">
+        <li class="cartao">
+          <h3>Turma iniciante</h3>
+          <p>Aprenda a postura, os golpes básicos e a condicionar o corpo, sem pressa.</p>
+        </li>
+        <li class="cartao">
+          <h3>Turma intermediária</h3>
+          <p>Combinações de golpes, defesa e treino com parceiro.</p>
+        </li>
+        <li class="cartao">
+          <h3>Turma avançada</h3>
+          <p>Sparring, técnica refinada e preparação para competir.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Rodapé: o ano e a data da última modificação são preenchidos pelo JavaScript (rodape.js) -->
+  <footer>
+    <p>© <span id="ano"></span> • Almir Araujo • Fire Fight</p>
+    <p id="ultima-modificacao"></p>
+  </footer>
+</body>
+</html>
